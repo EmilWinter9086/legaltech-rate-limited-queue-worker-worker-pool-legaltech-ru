@@ -1,0 +1,19 @@
+# legaltech-rate-limited-queue-worker-worker-pool-legaltech-ru
+
+> A Rust async worker for legal matter intake, signed document delivery, and deadline follow-up.
+
+## What this repository proves
+
+User outcome: A compact async queue worker with a visible legal matter decision and cutover path.
+Use case: legal-matter-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `Authorization`
+
+Infrai capabilities used: queue.create, queue.consume, queue.ack, queue.nack, queue.publish
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
